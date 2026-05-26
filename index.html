@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>POS System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button onclick="logout()">Logout</button>
+
+<h1>POS SYSTEM</h1>
+
+<!-- ADD PRODUCT -->
+<div class="box">
+    <h2>Add Product</h2>
+
+    <input type="text" id="name" placeholder="Product Name">
+    <input type="number" id="price" placeholder="Price">
+    <input type="number" id="stock" placeholder="Stock">
+
+    <button onclick="addProduct()">Add Product</button>
+</div>
+
+<!-- PRODUCTS -->
+<div class="box">
+    <h2>Products</h2>
+    <div id="productList"></div>
+</div>
+
+<!-- CART -->
+<div class="box">
+    <h2>Cart</h2>
+    <div id="cartList"></div>
+
+    <h3>Total: ₱<span id="total">0</span></h3>
+
+    <button onclick="checkout()">Checkout</button>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
